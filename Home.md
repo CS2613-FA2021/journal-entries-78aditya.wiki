@@ -1,4 +1,4 @@
-# JavaScript
+# JavaScript[JavaScript](https://github.com/CS2613-FA2021/journal-entries-78aditya/wiki/JavaScript)
 ## Syntax
 ### Literals and Variables
 JavaScript syntax allows the definition of two types of values: **Literals** which are fixed values and **Variables** which are variable values. Variables are used to store data values and to declare variables, the keywords **var**, **let** and **const** are used. **var** and **let** are JavaScript keywords. 
