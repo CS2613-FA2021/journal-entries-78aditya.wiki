@@ -1,1 +1,1 @@
-# JavaScript[JavaScript](https://github.com/CS2613-FA2021/journal-entries-78aditya/wiki/JavaScript)
+# [JavaScript](https://github.com/CS2613-FA2021/journal-entries-78aditya/wiki/JavaScript)
