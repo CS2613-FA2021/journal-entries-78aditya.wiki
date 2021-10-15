@@ -63,7 +63,7 @@ let z = 4;
 (x-y == z); //false
 ````
 ### Arrays
-Values of JavaScript arrays are written with square brackets and are separated by commas.
+Values of JavaScript arrays are written within square brackets and are separated by commas.
 
 ````
 const courses = ["CS2613","CS1303","CS2043","ECE2214","ECE2215","ECE2701","ECE2021"];
@@ -82,8 +82,14 @@ function addNumbers(x,y){
     return x+y;
 }
 ````
-A function can be called when an event occurs, when it is invoked by the JavaScript code or automatically (self invoked).
-
-
+A function can be called when an event occurs, when it is invoked by the JavaScript code or automatically (self invoked). JavaScript will return to execute the code after the function call once the block of code in the function is executed. Functions sometimes compute a return value which is sent back to the caller of the function.
+The main advantage of functions is that the block of code can be reused multiple times. Variables defined inside a JavaScript function are local and cannot be accessed outside the function code block.
+ ````
+//x cannot be accessed here
+function funcDef(){
+let x = 2;
+}
+//x cannot be accessed here
+````
 
 
