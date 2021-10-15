@@ -75,5 +75,15 @@ Objects, unlike arrays, are written with curly braces and are written as **name:
 ````
 const car = {make:"Toyota", model:"Camry", year:"2021", colour = "black"};
 ````
+## Functions
+A function is a block of code that performs a particular task.The keyword **function** is used to define a function followed by the name of the function and parentheses **()** inside which the parameter names are separated by commas. The block of code to be executed is placed between the curly braces. An example of a function that returns the sum of 2 numbers is given below.
+````
+function addNumbers(x,y){
+    return x+y;
+}
+````
+A function can be called when an event occurs, when it is invoked by the JavaScript code or automatically (self invoked).
+
+
 
 
