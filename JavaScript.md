@@ -68,7 +68,7 @@ Values of JavaScript arrays are written within square brackets and are separated
 ````
 const courses = ["CS2613","CS1303","CS2043","ECE2214","ECE2215","ECE2701","ECE2021"];
 ````
-In the above example, courses[0] returns "CS2613" and courses[1] returns "CS1303".
+In the above example, courses[0] returns "CS2613" and courses[1] returns "CS1303". The **length** function returns the number of elements in the array.
 
 ## Objects
 Objects, unlike arrays, are written with curly braces and are written as **name:value** pairs separated by commas. Example:
@@ -91,13 +91,61 @@ let x = 2;
 }
 //x cannot be accessed here
 ````
+(Week3)
+##Conditional Statements
+Conditional statements are executed in JavaScript as follows:
+1. **if** is used to execute a code block if condition is true.
+2. **else** is used after an **if** block to specify the block of code that is to be executed if the previous condition is false.
+3. **else if** is used after an **if** block to specify the block of code that is to be executed if the previous condition is false and another condition is to be checked before executing a code block.
+4. **switch** is used to specify alternate blocks of code to be executed.
+````
+if(condition1){
+\\code block to be executed if condition1 is true
+}
+else if (condition2){
+\\code block to be executed if the condition1 is false and condition2 is true
+}
+else{
+\\code block to be executed if condition1 and condition2 are false
+}
+````
+##Loops 
+Different types of loops in JavaScript include:
+1.**for**
+2.**for/in**
+3.**for/of**
+4.**while**
+5.**do/while**
+
+###For Loop
+````
+for(statement1; statement2; statement3){
+//code block to be executed
+}
+````
+Statement 1 is executed once at the beginning of the for loop.
+Statement 2 is checked each time before executing the loop again. If the statement is false, the loop doesn't execute again.
+Statement 3 is executed once each time after the execution of the loop.
+###While Loop
+````
+while(condition){
+//code block to be executed
+}
+````
+The condition is checked each time before executing the loop again and if the condition is false the loop doesn't execute again.
+
+
+
 ##Classes
-The keyword **class** is used to create a class in JavaScript and the keyword **constructor** is used to declare the class constructor. Example:
+The keyword **class** is used to create a class in JavaScript and the keyword **constructor** is used to declare the class constructor. Class functions can be created in the same way normal functions are created in JavaScript. Example:
 ````
 class Person{
     constructor(name,age){
         this.name = name;
         this.age = age;
+    }
+    displayDetails(){
+        return this.name + " " + this.name;
     }
 ````
 The following example shows how to create a class object.
@@ -105,7 +153,19 @@ The following example shows how to create a class object.
 let person1 = new person("Jake",27);
 let person2 = new person("Jacob",29);
 ````
-Class functions can be created in the same way normal functions are created in JavaScript.
+###Inheritance
+To inherit the methods and variables from a parent class, the keyword **extends** is used. The keyword super is used to call the parent methods or constructor.
+````
+class Kid extends person{
+    constructor(name,age){
+        super(name,age);
+    }
+    displayDetails(){
+        return super.displayDetails() + " MINOR";
+    }
+````
+
+    
 
 
 
