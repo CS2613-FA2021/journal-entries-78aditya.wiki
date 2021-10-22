@@ -12,7 +12,7 @@ x = 1;
 y = 2;
 ````
 
-#Operators
+# Operators
 Arithmetic Operators such as +, -, *, / can be used in JavaScript to compute values. To declare variables as shown in the section above, the assignment operator, **=** is used. If you add Strings, they will be concatenated. The following table describes the operators in JavaScript and their functions.
 
 Operator | Description
@@ -92,7 +92,7 @@ let x = 2;
 //x cannot be accessed here
 ````
 (Week3)
-##Conditional Statements
+## Conditional Statements
 Conditional statements are executed in JavaScript as follows:
 1. **if** is used to execute a code block if condition is true.
 2. **else** is used after an **if** block to specify the block of code that is to be executed if the previous condition is false.
@@ -100,24 +100,20 @@ Conditional statements are executed in JavaScript as follows:
 4. **switch** is used to specify alternate blocks of code to be executed.
 ````
 if(condition1){
-\\code block to be executed if condition1 is true
+    \\code block to be executed if condition1 is true
 }
 else if (condition2){
-\\code block to be executed if the condition1 is false and condition2 is true
+    \\code block to be executed if the condition1 is false and condition2 is true
 }
 else{
-\\code block to be executed if condition1 and condition2 are false
+    \\code block to be executed if condition1 and condition2 are false
 }
 ````
-##Loops 
+## Loops 
 Different types of loops in JavaScript include:
-1.**for**
-2.**for/in**
-3.**for/of**
-4.**while**
-5.**do/while**
+**for**, **for/in**, **for/of**, **while**, **do/while**
 
-###For Loop
+### For Loop
 ````
 for(statement1; statement2; statement3){
 //code block to be executed
@@ -126,7 +122,7 @@ for(statement1; statement2; statement3){
 Statement 1 is executed once at the beginning of the for loop.
 Statement 2 is checked each time before executing the loop again. If the statement is false, the loop doesn't execute again.
 Statement 3 is executed once each time after the execution of the loop.
-###While Loop
+### While Loop
 ````
 while(condition){
 //code block to be executed
@@ -134,9 +130,7 @@ while(condition){
 ````
 The condition is checked each time before executing the loop again and if the condition is false the loop doesn't execute again.
 
-
-
-##Classes
+## Classes
 The keyword **class** is used to create a class in JavaScript and the keyword **constructor** is used to declare the class constructor. Class functions can be created in the same way normal functions are created in JavaScript. Example:
 ````
 class Person{
@@ -153,10 +147,10 @@ The following example shows how to create a class object.
 let person1 = new person("Jake",27);
 let person2 = new person("Jacob",29);
 ````
-###Inheritance
+## Inheritance
 To inherit the methods and variables from a parent class, the keyword **extends** is used. The keyword super is used to call the parent methods or constructor.
 ````
-class Kid extends person{
+class Kid extends Person{
     constructor(name,age){
         super(name,age);
     }
