@@ -159,7 +159,7 @@ class Kid extends Person{
     }
 ````
 ## Arrow Functions
-Arrow functions help in writing shorter function syntax. An example of a one line normal function is given below:
+Arrow functions help in writing smaller function syntax. An example of a normal one line function is given below:
 ````
 function display(a){
     return a;
@@ -171,11 +171,11 @@ let display = (a) =>{
     return a;
 }
 ````
-Since the above function has only one statement that returns a value it can be further simplified as:
+Since the above function has only one statement that returns a value, it can be further simplified as:
 ````
 let display = a => a;
 ````
-Note that the parentheses has been removed as well since there is only one parameter.
+Note that the parentheses have been removed as well since there is only one parameter.
 
 Also note that in arrow functions, the handling of **this** operator is different. In a normal function, **this** refers to the object that called the function but in arrow functions, it refers to the object that defined the arrow function.
 
