@@ -1,5 +1,5 @@
-
-# Literals and Variables
+# Syntax and Semantics
+## Literals and Variables
 JavaScript syntax allows the definition of two types of values: **Literals** which are fixed values and **Variables** which are variable values. Variables are used to store data values and to declare variables, the keywords **var**, **let** and **const** are used. **var** and **let** are JavaScript keywords. Right after declaration, the variable has no value (or the value of **undefined**). You can also declare many variables in one statement. All JavaScript variables must be given unique names called identifiers that shouldn't include JavaScript keywords. **const** and **let** provides only Block Scope (the variables declared using them can be accessed only inside a block) while **var** provides Global Scope (the variables can be accessed outside the block). A **const** value cannot be reassigned and must be declared a value when it is declared. **let** variables cannot be redeclared while **const** variables cannot be reassigned.
 
 An example on how to declare variables in JavaScript is shown below.
@@ -12,7 +12,7 @@ x = 1;
 y = 2;
 ````
 
-# Operators
+## Operators
 Arithmetic Operators such as +, -, *, / can be used in JavaScript to compute values. To declare variables as shown in the section above, the assignment operator, **=** is used. If you add Strings, they will be concatenated. The following table describes the operators in JavaScript and their functions.
 
 Operator | Description
@@ -30,50 +30,6 @@ Example:
 ````
 let x;
 x = (4*6) + 5;
-````
-(Week 2)
-# Data Types
-JavaScript Data Types are dynamic which means that the same variables can hold different data types. 
-
-````
-let x;
-x = 10;
-x = "Word";
-````
-## Strings
-Strings are a series of characters and are written with quotes. Single or double quotes can be used.
-````
-let car1 = "Toyota 'Camry'";
-````
-## Numbers
-JavaScript has only one type of number and can be written with or without decimals. Very big or small numbers can be written with exponential notation.
-````
-let x = 2.11;
-let y = 5;
-let w = 45e6 //45000000
-let z = 45e-6 //0.000045
-````
-## Boolean
-JavaScript boolean variables can have a **true** or **false** value.
-````
-let x = 1;
-let y = 3;
-let z = 4;
-(x+y == z); //true
-(x-y == z); //false
-````
-## Arrays
-Values of JavaScript arrays are written within square brackets and are separated by commas.
-
-````
-const courses = ["CS2613","CS1303","CS2043","ECE2214","ECE2215","ECE2701","ECE2021"];
-````
-In the above example, courses[0] returns "CS2613" and courses[1] returns "CS1303". The **length** function returns the number of elements in the array.
-
-## Objects
-Objects, unlike arrays, are written with curly braces and are written as **name:value** pairs separated by commas. Example:
-````
-const car = {make:"Toyota", model:"Camry", year:"2021", colour = "black"};
 ````
 ## Functions
 A function is a block of code that performs a particular task.The keyword **function** is used to define a function followed by the name of the function and parentheses **()** inside which the parameter names are separated by commas. The block of code to be executed is placed between the curly braces. An example of a function that returns the sum of 2 numbers is given below.
@@ -129,35 +85,6 @@ while(condition){
 }
 ````
 The condition is checked each time before executing the loop again and if the condition is false the loop doesn't execute again.
-
-## Classes
-The keyword **class** is used to create a class in JavaScript and the keyword **constructor** is used to declare the class constructor. Class functions can be created in the same way normal functions are created in JavaScript. Example:
-````
-class Person{
-    constructor(name,age){
-        this.name = name;
-        this.age = age;
-    }
-    displayDetails(){
-        return this.name + " " + this.name;
-    }
-````
-The following example shows how to create a class object.
-````
-let person1 = new person("Jake",27);
-let person2 = new person("Jacob",29);
-````
-## Inheritance
-To inherit the methods and variables from a parent class, the keyword **extends** is used. The keyword super is used to call the parent methods or constructor.
-````
-class Kid extends Person{
-    constructor(name,age){
-        super(name,age);
-    }
-    displayDetails(){
-        return super.displayDetails() + " MINOR";
-    }
-````
 ## Arrow Functions
 Arrow functions help in writing smaller function syntax. An example of a normal one line function is given below:
 ````
@@ -179,6 +106,106 @@ Note that the parentheses have been removed as well since there is only one para
 
 Also note that in arrow functions, the handling of **this** operator is different. In a normal function, **this** refers to the object that called the function but in arrow functions, it refers to the object that defined the arrow function.
 
+
+
+(Week 2)
+# Data Structures and Libraries
+JavaScript Data Types are dynamic which means that the same variables can hold different data types. 
+
+````
+let x;
+x = 10;
+x = "Word";
+````
+## Strings
+Strings are a series of characters and are written with quotes. Single or double quotes can be used.
+````
+let car1 = "Toyota 'Camry'";
+````
+## Numbers
+JavaScript has only one type of number and can be written with or without decimals. Very big or small numbers can be written with exponential notation.
+````
+let x = 2.11;
+let y = 5;
+let w = 45e6 //45000000
+let z = 45e-6 //0.000045
+````
+## Boolean
+JavaScript boolean variables can have a **true** or **false** value.
+````
+let x = 1;
+let y = 3;
+let z = 4;
+(x+y == z); //true
+(x-y == z); //false
+````
+## Arrays
+Values of JavaScript arrays are written within square brackets and are separated by commas.
+
+````
+const courses = ["CS2613","CS1303","CS2043","ECE2214","ECE2215","ECE2701","ECE2021"];
+````
+In the above example, courses[0] returns "CS2613" and courses[1] returns "CS1303". The **length** function returns the number of elements in the array.
+
+## Objects
+Objects, unlike arrays, are written with curly braces and are written as **name:value** pairs separated by commas. Example:
+````
+const car = {make:"Toyota", model:"Camry", year:"2021", colour = "black"};
+````
+
+## Classes
+The keyword **class** is used to create a class in JavaScript and the keyword **constructor** is used to declare the class constructor. Class functions can be created in the same way normal functions are created in JavaScript. Example:
+````
+class Person{
+    constructor(name,age){
+        this.name = name;
+        this.age = age;
+    }
+    displayDetails(){
+        return this.name + " " + this.name;
+    }
+````
+The following example shows how to create a class object.
+````
+let person1 = new person("Jake",27);
+let person2 = new person("Jacob",29);
+````
+# Supported Paradigms
+JavaScript is a multi-paradigm programming language. It supports Functional, Object Oriented programming with Prototypical Inheritance and Procedural programming.
+
+## Object Oriented Programming
+JavaScript is not a class based object oriented language but it has other ways of using Object Oriented Programming.
+
+### Prototypical Inheritance
+Prototypical Inheritance refers to the ability to access the properties of an object from another object instead of classes. JavaScript prototype is used to add new methods and properties to an object constructor that already exists. To inherit the methods and variables from a parent class, the keyword **extends** is used. The keyword **super** is used to call the parent methods or constructor.
+Consider the following parent class:
+````
+class Person{
+    constructor(name,age){
+        this.name = name;
+        this.age = age;
+    }
+    displayDetails(){
+        return this.name + " " + this.name;
+    }
+````
+The following class represents a child class of the parent class shown above.
+````
+class Kid extends Person{
+    constructor(name,age){
+        super(name,age);
+    }
+    displayDetails(){
+        return super.displayDetails() + " MINOR";
+    }
+````
+## Functional Programming
+Functional Programming refers to constructing code using functions, which take in inputs called arguments and sometimes return outputs. Functional programming makes use of lambda expressions to create functions. Class methods also don't have to declared in JavaScript unlike other programming languages.
+
+## Procedural Programming
+Procedural Programming uses a structured approach to code the program. The program is broken down to sequences of instructions to be executed by the computer in order.
+
+# Under the Hood
 
 
 
