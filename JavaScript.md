@@ -206,7 +206,26 @@ Functional Programming refers to constructing code using functions, which take i
 Procedural Programming uses a structured approach to code the program. The program is broken down to sequences of instructions to be executed by the computer in order.
 
 # Under the Hood
+## Scripting
+JavaScript is a scripting language although it can be used both for scripting and programming. The fact that it is scripted means that it is compiled and not interpreted. The biggest disadvantage of this is the speed although it is not noticeable unless it's a very large project.
+## Dynamically Typed
+JavaScript is also a dynamically typed language meaning that variables do not have to be explicitly declared. And when these variables are declared, the JavaScript engine will handle the memory assignment and it frees the memory when they are no longer used. 
+## Semicolons in JavaScript
+JavaScript requires semicolons but the JavaScript parser adds them automatically during the parsing of the source code.
+## Web Development
+JavaScript is mainly used for web development along with HTML and CSS. HTML provides the basic site structure, CSS controls the layout and presentation of the website while JavaScript controls the behaviour of different elements.
+## Asynchronous Programming in JavaScript
+Asynchronous programming allows code to be executed immediately while synchronous code is executed in order and blocks further execution of remaining code until current one is finished. JavaScript makes use of asynchronous programming through async functions and promises.
 
+
+
+# References
+https://www.w3schools.com/js/
+https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb
+https://academind.com/tutorials/functional-vs-oop-vs-procedural
+https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb
+https://eloquentjavascript.net/
+https://www.geeksforgeeks.org/synchronous-and-asynchronous-in-javascript/
 
 
 
