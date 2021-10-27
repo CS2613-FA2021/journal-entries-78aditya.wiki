@@ -56,13 +56,13 @@ Conditional statements are executed in JavaScript as follows:
 4. **switch** is used to specify alternate blocks of code to be executed.
 ````
 if(condition1){
-    \\code block to be executed if condition1 is true
+    //code block to be executed if condition1 is true
 }
 else if (condition2){
-    \\code block to be executed if the condition1 is false and condition2 is true
+    //code block to be executed if the condition1 is false and condition2 is true
 }
 else{
-    \\code block to be executed if condition1 and condition2 are false
+    //code block to be executed if condition1 and condition2 are false
 }
 ````
 ## Loops 
@@ -72,7 +72,7 @@ Different types of loops in JavaScript include:
 ### For Loop
 ````
 for(statement1; statement2; statement3){
-//code block to be executed
+    //code block to be executed
 }
 ````
 Statement 1 is executed once at the beginning of the for loop.
@@ -81,7 +81,7 @@ Statement 3 is executed once each time after the execution of the loop.
 ### While Loop
 ````
 while(condition){
-//code block to be executed
+    //code block to be executed
 }
 ````
 The condition is checked each time before executing the loop again and if the condition is false the loop doesn't execute again.
