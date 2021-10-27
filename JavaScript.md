@@ -47,7 +47,7 @@ let x = 2;
 }
 //x cannot be accessed here
 ````
-(Week3)
+
 ## Conditional Statements
 Conditional statements are executed in JavaScript as follows:
 1. **if** is used to execute a code block if condition is true.
@@ -108,7 +108,6 @@ Also note that in arrow functions, the handling of **this** operator is differen
 
 
 
-(Week 2)
 # Data Structures and Libraries
 JavaScript Data Types are dynamic which means that the same variables can hold different data types. 
 
