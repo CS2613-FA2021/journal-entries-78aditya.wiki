@@ -220,12 +220,12 @@ Asynchronous programming allows code to be executed immediately while synchronou
 
 
 # References
-https://www.w3schools.com/js/
-https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb
-https://academind.com/tutorials/functional-vs-oop-vs-procedural
-https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb
-https://eloquentjavascript.net/
-https://www.geeksforgeeks.org/synchronous-and-asynchronous-in-javascript/
+* https://www.w3schools.com/js/
+* https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb
+* https://academind.com/tutorials/functional-vs-oop-vs-procedural
+* https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb
+* https://eloquentjavascript.net/
+* https://www.geeksforgeeks.org/synchronous-and-asynchronous-in-javascript/
 
 
 
