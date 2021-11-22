@@ -104,6 +104,13 @@ Hash tables implements mapping from key to value. Keys and values can be of any 
 (hash-ref ht "ship"; 'water
 ````
 ## Vectors
+Vectors are an array of fixed length that contain arbitrary values. They are different from lists since they support updating elements. 
+
+## Structure type
+Structure types are user defined data structures with arbitrary number of fields. However, they can't be used with library functions since they are very distinct.
+
+## Libraries 
+Racket supports a variety of pre-included libraries which helps users avoid errors and provides them with predefined functions to make writing code easier. 
 
 
 
