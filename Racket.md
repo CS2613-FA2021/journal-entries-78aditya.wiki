@@ -1,8 +1,51 @@
 # Syntax and Semantics
+Racket is built around evaluating expressions and expressions are made up of variables, primitives, definitions and other expressions. The syntax in Racket is very different compared to most programming languages as it follows the polish notation which means that the operator is written first and then the variables.
 
-Racket's syntax includes datatypes such as numbers, strings, binary, octal, byte and byte strings, boolean etc. 
+## Variables 
+Variables are initialized in Racket with the keyword **define**. Variables can be of type Numbers, strings, boolean (#t for true and #f for false), byte and byte string etc. 
 
-Definition:
+````
+(define x 5)
+````
+## Arithmetic Operators: 
+Addition: +
+Subtraction:-
+Multiplication: *
+Division: /
+Exponentiation: expt
+Absolute Value: abs
+
+## Functions
+Functions are defined in the same way as variables. The keyword define followed by the name of the function and the argument(s) and body of the function are written which are then enclosed by brackets.
+````
+(define (multiply x y) (* x y))
+````
+The keyword **lambda** can also be used to write functions. The function written above can be written and called using lambda in the following manner.
+````
+((lambda (a b) (* a b) 3 4)
+````
+## Comments
+Unlike most languages, single line comments in racket are indicated by semi-colons. Multi line comments are indicated by **#|** and **|#**.
+## Conditional Statements
+Conditional statements can be written use **if** or **cond**.
+Syntax for if:
+````
+(if (test expression) (statement to be executed if true) (statement to be executed if false))
+````
+Example: 
+````
+(if (> 5 1) "5 is greater" "1 is greater"); __5 is greater__
+````
+Example using **cond**
+````
+(cond
+[(positive? -3) (error "doesn't get here")]
+[(zero? -2) (error "doesn't get here, either")]
+[(positive? 2) 'here]); __here__
+````
+## Recursion
+Recursions are very important in Racket since racket is a functional programming language. Recursion is the act of the function calling itself. Recursions usually have base cases to terminate the function calls to itself. 
+
 
 # Supported Paradigms
 ## Functional Programming
@@ -15,17 +58,8 @@ Object Oriented Programming
 Racket supports object oriented programming because it has classes where functions and variables can be defined. Racket supports inheritance as well which means that child classes can inherit functions from parent classes.
 
 
-Arithmetic Operators: 
-Addition: +
-Subtraction:-
-Multiplication: *
-Division: /
-Exponentiation: expt
-Absolute Value: abs
 
-Defining variables in racket:
-To define a variable in racket, write the keyword define followed by variable name and then value enclosed by brackets.
-(define x 10) 
+
 
 To define a function in racket:
 define can be used:
@@ -49,5 +83,30 @@ Example: (if (> 5 1) "5 is greater" "1 is greater")
    [(positive? -3) (error "doesn't get here")]
    [(zero? -2) (error "doesn't get here, either")]
    [(positive? 2) 'here])
+
+# Data Structures and Libraries
+## Lists
+The following example shows how a list can be created and some of the different functions that can be used on lists.
+````
+(define a (list 1 2 3 4)); creates a list of four numbers
+(length (list 1 2 3 4 5))l; returns 5
+(list-ref (list "apple" "banana" "orange") 1); returns banana
+(append (list 1 2) (list 3 4)); returns '(1 2 3 4)
+(reverse (list 1 2)); returns '(2 1)
+````
+## Pairs
+A pair can only hold 2 values and the **car** and **cdr** procedures are used to get the first and second pair elements. Pairs once declared are constant. 
+
+## Hash Tables
+Hash tables implements mapping from key to value. Keys and values can be of any data types. Hash tables are mutable which means that they can be changed. 
+```
+(define ht (hash "car" 'land' "ship" 'water'))
+(hash-ref ht "ship"; 'water
+````
+## Vectors
+
+
+
+
 
 
