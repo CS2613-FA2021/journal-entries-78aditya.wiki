@@ -47,34 +47,11 @@ Example using **cond**
 Recursions are very important in Racket since racket is a functional programming language. Recursion is the act of the function calling itself. Recursions usually have base cases to terminate the function calls to itself. 
 
 
-.
 
 
 
 
 
-To define a function in racket:
-define can be used:
-(define (multiply x y) (* x y))
-
-lambda can be used. 
-Example: ((lambda (a b) (* a b) 3 4) ;
-
-Racket uses malloc and allocation functions that are provided by a garbage collector. Racket CGC uses a conservative garbage Collector that recognizes pointers at the beginning of allocated objects. Racket 3m uses a precise garbage collector that moves objects during collection.
-
-2 types of conditional statements:
-
-Racket is a scripting language which means that it is interpreted at the runtime. An added added of interpreted languages is that they are easy to test and debug. The biggest disadvantage of scripting languages is that they are slower than languages like C++.
-
-
-
-1. (if (test expression) (statement to be executed if true) (statement to be executed if false))
-Example: (if (> 5 1) "5 is greater" "1 is greater")
-
-2. (cond
-   [(positive? -3) (error "doesn't get here")]
-   [(zero? -2) (error "doesn't get here, either")]
-   [(positive? 2) 'here])
 
 # Data Structures and Libraries
 ## Lists
@@ -104,8 +81,29 @@ Structure types are user defined data structures with arbitrary number of fields
 ## Libraries 
 Racket supports a variety of pre-included libraries which helps users avoid errors and provides them with predefined functions to make writing code easier. Some of the libraries in racket include parssing libraries, GUI libraries and network libraries.
 
+# Supported Paradigms
 
+Racket is mainly a functional programming language but Racket supports imperative, logic, meta, modular, object-oriented and reflective programming too. 
 
+## Functional Programming
+Racket is a programming language that is mainly functional. It's parent languages Scheme and Lisp were also Functional Programming languages. Functional programming is a paradigm in which programs have pure functions. Pure functions take data to process that data to get results and return the same result for the input every time. Racket also allows higher-order functions that take in other functions are arguments. Functional programming also follows a sequence of rules that the program follows.
+
+## Object Oriented Programming
+Racket supports object oriented programming because it has classes where functions and variables can be defined. Racket supports inheritance as well which means that child classes can inherit functions from parent classes. Object oriented programming in racket is similar to that in Java and C++.
+
+# Under the Hood
+
+## Memory Management
+Racket allows for manual and automatic garbage collection. Racket uses malloc and allocation functions that are provided by a garbage collector. Racket CGC uses a conservative garbage Collector that recognizes pointers at the beginning of allocated objects. Racket 3m uses a precise garbage collector that moves objects during collection.
+
+## Scripting Language 
+Racket is a scripting language which means that it is interpreted at the runtime. An added advantage of interpreted languages is that they are easy to test and debug. The biggest disadvantage of scripting languages is that they are slower than languages like C++. Racket is also used as a scripting language in video game development.
+
+## DrRacket
+DrRacket is the IDE used to write Racket Code. It includes a terminal for user interaction and output, a syntax checker and debugger.
+
+## Macros
+Macros are syntactic form with an associated transformed to expand the original form into existing forms. This means that macros are an extension to the racket compiler 
 
 
 
