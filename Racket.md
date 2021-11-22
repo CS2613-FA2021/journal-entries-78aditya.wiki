@@ -105,6 +105,18 @@ DrRacket is the IDE used to write Racket Code. It includes a terminal for user i
 ## Macros
 Macros are syntactic form with an associated transformed to expand the original form into existing forms. This means that macros are an extension to the racket compiler 
 
+## Insight
+I did not like Racket much and probably would not like to use it again. However, I see why some universities opt for this language as the first year language. A programming background is not required to understand the language unlike most of the other languages. The brackets and syntax are the toughest part in racket since they make coding a lot tougher in racket than it actually is.
+
+# References
+https://www.youtube.com/watch?v=n_7drg-R-YY
+https://www.youtube.com/watch?v=eeyjTatp_fI
+https://docs.racket-lang.org/reference/booleans.html
+https://docs.racket-lang.org/guide/performance.html?q=compiler#%28tech._c%29
+https://docs.racket-lang.org/guide/macros.html#:~:text=A%20macro%20is%20a%20syntactic%20form%20with%20an,expand%20into%20a%20small%20set%20of%20core%20constructs.
+https://beautifulracket.com/funstacker/
+https://en.wikipedia.org/wiki/Racket_(programming_language)
+
 
 
 
