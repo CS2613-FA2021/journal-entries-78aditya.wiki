@@ -47,15 +47,7 @@ Example using **cond**
 Recursions are very important in Racket since racket is a functional programming language. Recursion is the act of the function calling itself. Recursions usually have base cases to terminate the function calls to itself. 
 
 
-# Supported Paradigms
-## Functional Programming
-Racket is a programming language that is mainly functional. Functional programming is a paradigm in which programs have pure functions. Pure functions take data to process that data to get results and return the same result for the input every time.
-
-Racket is mainly a functional programming language but Racket supports imperative and object oriented programming too.
-
-
-Object Oriented Programming
-Racket supports object oriented programming because it has classes where functions and variables can be defined. Racket supports inheritance as well which means that child classes can inherit functions from parent classes.
+.
 
 
 
@@ -110,7 +102,8 @@ Vectors are an array of fixed length that contain arbitrary values. They are dif
 Structure types are user defined data structures with arbitrary number of fields. However, they can't be used with library functions since they are very distinct.
 
 ## Libraries 
-Racket supports a variety of pre-included libraries which helps users avoid errors and provides them with predefined functions to make writing code easier. 
+Racket supports a variety of pre-included libraries which helps users avoid errors and provides them with predefined functions to make writing code easier. Some of the libraries in racket include parssing libraries, GUI libraries and network libraries.
+
 
 
 
