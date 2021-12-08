@@ -117,6 +117,7 @@ Title('Bar Graph'); %title of the graph
 x = [200 300 400 500];
 scatter(x,y); %creates a scatter plot
 pie(y); %creates a pie chart
+````
 
 # Data Structures and Libraries
 ## Vectors
@@ -172,9 +173,15 @@ One of the core concepts of MATLAB is vectorization. Vectorization refers to exp
 ## MATLAB IDE
 MATLAB is usually used within it's own IDE because of the extensive amounts of features available. Since it's an interpreted language, I found the IDE similar to the one used in Racket but MATLAB usually takes a lot more time to run programs as compared to other languages, 
 
+## Final thoughts and Insight
+MATLAB turned out to be very different from any other programming language I have learned so far. I found that it is used for different things such as graphing and visualization of data unlike most of the other programming languages. While I liked the language, I don't think I will use it again in the future. I think MATLAB would be a great language for beginners too since a programming background isn't necessary.
 
-
-
+# References
+* https://www.mathworks.com/company/newsletters/articles/new-functions-for-vectorizing-operations-on-any-data-type.html
+* https://www.mathworks.com/help/matlab/creating_plots/using-high-level-plotting-functions.htmlhttps://en.wikipedia.org/wiki/MATLAB
+*https://www.mathworks.com/support/search.html?q=operators&page=1
+* https://www.tutorialspoint.com/matlab/matlab_variables.htm
+* https://www.tutorialspoint.com/matlab/matlab_syntax.htm
 
 
 
